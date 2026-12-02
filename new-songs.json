@@ -1,1 +1,12 @@
-JSON
+[
+  {
+    "id": "mm_001",
+    "title": "အချစ်ပွဲ",
+    "artist": "Pone Yape Ft. NJ",
+    "lang": "myanmar",
+    "file": "Pone_Yape_-_အချစ်ပွဲ_Ft._NJ.mp4",
+    "thumbnail": "",
+    "download_url": "https://github.com/thu305279-coder/new-songs.json/releases/download/v1.0/song1.mp4"
+  }
+]
+
